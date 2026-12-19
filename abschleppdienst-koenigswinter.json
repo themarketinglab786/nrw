@@ -1,0 +1,102 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Startseite",
+            "item": "https://nrwjanisianabschleppdienst.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Einsatzgebiete",
+            "item": "https://nrwjanisianabschleppdienst.com/#einsatzgebiete"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Abschleppdienst Königswinter",
+            "item": "https://nrwjanisianabschleppdienst.com/abschleppdienst-koenigswinter/"
+          }
+        ]
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://nrwjanisianabschleppdienst.com/#business",
+        "name": "NRW Janisian Abschleppdienst",
+        "url": "https://nrwjanisianabschleppdienst.com/",
+        "telephone": "+4915254146914",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "53840",
+          "addressLocality": "Troisdorf",
+          "addressCountry": "DE"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://nrwjanisianabschleppdienst.com/abschleppdienst-koenigswinter/#service",
+        "name": "Abschleppdienst und Pannenhilfe in Königswinter",
+        "serviceType": "Abschleppdienst und Pannenhilfe",
+        "provider": {
+          "@id": "https://nrwjanisianabschleppdienst.com/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Königswinter"
+        },
+        "url": "https://nrwjanisianabschleppdienst.com/abschleppdienst-koenigswinter/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Kann ich Sie auch als Besucher oder Urlauber kontaktieren?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Unser Abschlepp- und Pannendienst steht Einwohnern und Besuchern von Königswinter zur Verfügung."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was soll ich tun, wenn ich meinen genauen Standort nicht kenne?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sie können uns Ihren aktuellen Standort per WhatsApp senden, damit wir Ihr Fahrzeug leichter finden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Helfen Sie auch in Ittenbach oder Oberpleis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Unser Einsatzgebiet umfasst auch die Ortschaften auf den Höhen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Schleppen Sie auch falsch geparkte Fahrzeuge ab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir führen keine geplanten Abschleppen bei Pannee oder Überführungen von A nach B durch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie läuft die Kostenabsprache in Königswinter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der Aufwand hängt von Panne, Standort und Strecke ab. Eine Preisauskunft ohne Kenntnis Ihrer Situation geben wir nicht. Rufen Sie uns bei einer akuten Panne an, dann klären wir die Kosten persönlich, bevor wir losfahren."
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

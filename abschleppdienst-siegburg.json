@@ -1,0 +1,102 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Startseite",
+            "item": "https://nrwjanisianabschleppdienst.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Einsatzgebiete",
+            "item": "https://nrwjanisianabschleppdienst.com/#einsatzgebiete"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Abschleppdienst Siegburg",
+            "item": "https://nrwjanisianabschleppdienst.com/abschleppdienst-siegburg/"
+          }
+        ]
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://nrwjanisianabschleppdienst.com/#business",
+        "name": "NRW Janisian Abschleppdienst",
+        "url": "https://nrwjanisianabschleppdienst.com/",
+        "telephone": "+4915254146914",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "53840",
+          "addressLocality": "Troisdorf",
+          "addressCountry": "DE"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://nrwjanisianabschleppdienst.com/abschleppdienst-siegburg/#service",
+        "name": "Abschleppdienst und Pannenhilfe in Siegburg",
+        "serviceType": "Abschleppdienst und Pannenhilfe",
+        "provider": {
+          "@id": "https://nrwjanisianabschleppdienst.com/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Siegburg"
+        },
+        "url": "https://nrwjanisianabschleppdienst.com/abschleppdienst-siegburg/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Können Sie mir auch auf einem Parkplatz helfen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Wir bieten Pannenhilfe auf Parkplätzen, öffentlichen Straßen und an Ihrem Wohnort an, sofern der Einsatzort zugänglich ist."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Helfen Sie auch, wenn mein Tank leer ist?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Bei Kraftstoffmangel liefern wir Kraftstoff direkt zu Ihrem Fahrzeug."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was mache ich, wenn ich auf der A3 bei Siegburg liegen bleibe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Schalten Sie den Warnblinker ein, ziehen Sie die Warnweste an und warten Sie hinter der Leitplanke. Bei Gefahr rufen Sie 112 oder 110 an, danach melden Sie sich bei uns."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Schleppen Sie auch falsch geparkte Fahrzeuge ab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir führen keine geplanten Abschleppen bei Pannee oder Überführungen von A nach B durch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie läuft die Kostenabsprache in Siegburg?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der Aufwand hängt von Panne, Standort und Strecke ab. Eine Preisauskunft ohne Kenntnis Ihrer Situation geben wir nicht. Rufen Sie uns bei einer akuten Panne an, dann klären wir die Kosten persönlich, bevor wir losfahren."
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

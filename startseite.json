@@ -1,0 +1,115 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://nrwjanisianabschleppdienst.com/#business",
+        "name": "NRW Janisian Abschleppdienst",
+        "url": "https://nrwjanisianabschleppdienst.com/",
+        "telephone": "+4915254146914",
+        "founder": {
+          "@type": "Person",
+          "name": "Harout Janisian"
+        },
+        "description": "Abschleppdienst, Abschleppen nach Unfall, Pannenhilfe und Abschleppen bei Panne für Pkw, SUV und Kleintransporter in Troisdorf, Bonn, Köln und im Rhein-Sieg-Kreis.",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "53840",
+          "addressLocality": "Troisdorf",
+          "addressCountry": "DE"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Troisdorf"
+          },
+          {
+            "@type": "City",
+            "name": "Bonn"
+          },
+          {
+            "@type": "City",
+            "name": "Köln"
+          },
+          {
+            "@type": "City",
+            "name": "Siegburg"
+          },
+          {
+            "@type": "City",
+            "name": "Hennef"
+          },
+          {
+            "@type": "City",
+            "name": "Königswinter"
+          },
+          {
+            "@type": "City",
+            "name": "Sankt Augustin"
+          },
+          {
+            "@type": "City",
+            "name": "Niederkassel"
+          },
+          {
+            "@type": "City",
+            "name": "Lohmar"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://nrwjanisianabschleppdienst.com/#website",
+        "url": "https://nrwjanisianabschleppdienst.com/",
+        "name": "NRW Janisian Abschleppdienst",
+        "inLanguage": "de"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Schleppen Sie auch falsch geparkte Fahrzeuge ab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir führen keine geplanten Abschleppen bei Pannee oder Überführungen von A nach B durch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche Fahrzeuge schleppen Sie ab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pkw, SUV und Kleintransporter. LKW, Busse und Schwerlastfahrzeuge gehören nicht zu unserem Angebot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was soll ich beim Anruf sagen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nennen Sie Ihren Standort, die Fahrzeugmarke und kurz, was passiert ist. Dann besprechen wir das weitere Vorgehen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wohin bringen Sie mein Fahrzeug?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zu einer Werkstatt in der Nähe oder an einen sicheren Ort, das klären wir am Telefon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie läuft die Kostenabsprache?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Die Kosten hängen von Strecke und Situation ab und werden persönlich am Telefon geklärt. Eine Preisauskunft ohne Kenntnis Ihrer Situation geben wir nicht. Rufen Sie uns bei einer akuten Panne an."
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

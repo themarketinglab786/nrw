@@ -1,0 +1,102 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Startseite",
+            "item": "https://nrwjanisianabschleppdienst.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Einsatzgebiete",
+            "item": "https://nrwjanisianabschleppdienst.com/#einsatzgebiete"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Abschleppdienst Troisdorf",
+            "item": "https://nrwjanisianabschleppdienst.com/abschleppdienst-troisdorf/"
+          }
+        ]
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://nrwjanisianabschleppdienst.com/#business",
+        "name": "NRW Janisian Abschleppdienst",
+        "url": "https://nrwjanisianabschleppdienst.com/",
+        "telephone": "+4915254146914",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "53840",
+          "addressLocality": "Troisdorf",
+          "addressCountry": "DE"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://nrwjanisianabschleppdienst.com/abschleppdienst-troisdorf/#service",
+        "name": "Abschleppdienst und Pannenhilfe in Troisdorf",
+        "serviceType": "Abschleppdienst und Pannenhilfe",
+        "provider": {
+          "@id": "https://nrwjanisianabschleppdienst.com/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Troisdorf"
+        },
+        "url": "https://nrwjanisianabschleppdienst.com/abschleppdienst-troisdorf/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Kann ich Ihnen meinen Standort per WhatsApp schicken?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Sie können uns Ihren aktuellen Standort per WhatsApp senden, damit wir Ihr Fahrzeug leichter finden."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Können Sie mir helfen, wenn mein Auto vor der Haustür nicht startet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Bei einer leeren Batterie bieten wir Starthilfe direkt an Ihrem Wohnort an."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was passiert, wenn eine Hilfe vor Ort nicht möglich ist?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dann schleppen wir Ihr Fahrzeug zu einer Werkstatt in der Nähe ab."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Schleppen Sie auch falsch geparkte Fahrzeuge ab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir führen keine geplanten Abschleppen bei Pannee oder Überführungen von A nach B durch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie läuft die Kostenabsprache in Troisdorf?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der Aufwand hängt von Panne, Standort und Strecke ab. Eine Preisauskunft ohne Kenntnis Ihrer Situation geben wir nicht. Rufen Sie uns bei einer akuten Panne an, dann klären wir die Kosten persönlich, bevor wir losfahren."
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
