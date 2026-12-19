@@ -1,3 +1,54 @@
 {
-  "trailingSlash": true
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/abschleppdienst-bonn/",
+      "destination": "/abschleppdienst-bonn.html"
+    },
+    {
+      "source": "/abschleppdienst-hennef/",
+      "destination": "/abschleppdienst-hennef.html"
+    },
+    {
+      "source": "/abschleppdienst-koenigswinter/",
+      "destination": "/abschleppdienst-koenigswinter.html"
+    },
+    {
+      "source": "/abschleppdienst-koln-porz/",
+      "destination": "/abschleppdienst-koln-porz.html"
+    },
+    {
+      "source": "/abschleppdienst-lohmar/",
+      "destination": "/abschleppdienst-lohmar.html"
+    },
+    {
+      "source": "/abschleppdienst-niederkassel/",
+      "destination": "/abschleppdienst-niederkassel.html"
+    },
+    {
+      "source": "/abschleppdienst-sankt-augustin/",
+      "destination": "/abschleppdienst-sankt-augustin.html"
+    },
+    {
+      "source": "/abschleppdienst-siegburg/",
+      "destination": "/abschleppdienst-siegburg.html"
+    },
+    {
+      "source": "/abschleppdienst-troisdorf/",
+      "destination": "/abschleppdienst-troisdorf.html"
+    },
+    {
+      "source": "/datenschutz/",
+      "destination": "/datenschutz.html"
+    },
+    {
+      "source": "/impressum/",
+      "destination": "/impressum.html"
+    },
+    {
+      "source": "/pannenhilfe-autobahn/",
+      "destination": "/pannenhilfe-autobahn.html"
+    }
+  ]
 }
