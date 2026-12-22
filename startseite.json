@@ -7,12 +7,12 @@
         "@id": "https://nrwjanisianabschleppdienst.com/#business",
         "name": "NRW Janisian Abschleppdienst",
         "url": "https://nrwjanisianabschleppdienst.com/",
-        "telephone": "+4915254146914",
+        "telephone": "01525 4146914",
         "founder": {
           "@type": "Person",
           "name": "Harout Janisian"
         },
-        "description": "Abschleppdienst, Abschleppen nach Unfall, Pannenhilfe und Abschleppen bei Panne für Pkw, SUV und Kleintransporter in Troisdorf, Bonn, Köln und im Rhein-Sieg-Kreis.",
+        "description": "Abschleppdienst, Abschleppen nach Unfall, Pannenhilfe und Abschleppen bei Panne für Pkw, SUV und leichte Nutzfahrzeuge in Troisdorf, Bonn, Köln und im Rhein-Sieg-Kreis.",
         "address": {
           "@type": "PostalAddress",
           "postalCode": "53840",
@@ -73,7 +73,7 @@
             "name": "Schleppen Sie auch falsch geparkte Fahrzeuge ab?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir führen keine geplanten Abschleppen bei Pannee oder Überführungen von A nach B durch."
+              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir helfen nur bei Pannen und Unfällen. Geplante Fahrten oder Überführungen von A nach B bieten wir nicht an."
             }
           },
           {
@@ -81,7 +81,7 @@
             "name": "Welche Fahrzeuge schleppen Sie ab?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pkw, SUV und Kleintransporter. LKW, Busse und Schwerlastfahrzeuge gehören nicht zu unserem Angebot."
+              "text": "Pkw, SUV und leichte Nutzfahrzeuge. LKW, Busse und Schwerlastfahrzeuge gehören nicht zu unserem Angebot."
             }
           },
           {

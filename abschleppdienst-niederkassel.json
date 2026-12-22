@@ -30,7 +30,7 @@
         "@id": "https://nrwjanisianabschleppdienst.com/#business",
         "name": "NRW Janisian Abschleppdienst",
         "url": "https://nrwjanisianabschleppdienst.com/",
-        "telephone": "+4915254146914",
+        "telephone": "01525 4146914",
         "address": {
           "@type": "PostalAddress",
           "postalCode": "53840",
@@ -84,7 +84,7 @@
             "name": "Schleppen Sie auch falsch geparkte Fahrzeuge ab?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir führen keine geplanten Abschleppen bei Pannee oder Überführungen von A nach B durch."
+              "text": "Nein. Wir bieten keinen Abschleppdienst für falsch geparkte Fahrzeuge an. Wir helfen ausschließlich bei akuter Panne und Unfall. Wir helfen nur bei Pannen und Unfällen. Geplante Fahrten oder Überführungen von A nach B bieten wir nicht an."
             }
           },
           {
